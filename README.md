@@ -32,7 +32,7 @@ I bridge business strategy and quantitative analytics—translating raw data int
 
 | Project | Focus | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **Customer Churn & Revenue-at-Risk Analysis** | Predict churn drivers and quantify high-risk segments | `Python` `Scikit-learn` `Power BI` | In Progress |
+| **[Customer Churn & Revenue-at-Risk Analysis](https://github.com/Navaraj08/customer-churn-analysis)** | Predict churn drivers and quantify high-risk segments | `Python` `Scikit-learn` `Power BI` | Active |
 | **Executive Sales & Margin KPI Dashboard** | Interactive regional, category, and YoY performance tracking | `Power BI` `Power Query` `Excel` | Planned |
 | **Marketing ROI & Funnel Optimization** | Evaluate channel efficiency and budget reallocation | `Python` `Tableau` `Looker Studio` | Planned |
 | **Automated Budget vs. Actual Variance Tracker** | One-click refreshable variance reporting for leadership | `Excel` `Power Query` `VBA` | Planned |
