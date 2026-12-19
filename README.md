@@ -33,9 +33,10 @@ I bridge business strategy and quantitative analytics—translating raw data int
 | Project | Focus | Stack | Status |
 | :--- | :--- | :--- | :--- |
 | **[Customer Churn & Revenue-at-Risk Analysis](https://github.com/Navaraj08/customer-churn-analysis)** | Predict churn drivers and quantify high-risk segments | `Python` `Scikit-learn` `Power BI` | Active |
-| **Executive Sales & Margin KPI Dashboard** | Interactive regional, category, and YoY performance tracking | `Power BI` `Power Query` `Excel` | Planned |
+| **[Executive Sales & Margin KPI Dashboard](https://github.com/Navaraj08/sales-kpi-dashboard)** | Interactive regional, category, and YoY performance tracking | `Power BI` `Power Query` `Excel` | Active |
 | **Marketing ROI & Funnel Optimization** | Evaluate channel efficiency and budget reallocation | `Python` `Tableau` `Looker Studio` | Planned |
 | **Automated Budget vs. Actual Variance Tracker** | One-click refreshable variance reporting for leadership | `Excel` `Power Query` `VBA` | Planned |
+| **[Business Analytics Toolkit](https://github.com/Navaraj08/business-analytics-toolkit)** | Reusable Python EDA, Power BI DAX, Power Query & VBA snippets | `Python` `DAX` `Excel` `VBA` | Active |
 
 ---
 
